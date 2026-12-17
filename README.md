@@ -20,7 +20,7 @@ I turned my interest in Formula 1 into a guessing game. One mode challenges you 
 
 [Play F1dle](https://f1dle-md.fly.dev/)
 
-### [F1 Ticket System](https://github.com/MaelDemory/projet-blockchain-CI1)
+### [F1 Ticket System](https://github.com/MaelDemory/f1-ticket-system)
 
 What happens if a Grand Prix gets cancelled after the organiser has withdrawn the ticket revenue? For a university project, I wrote a Solidity contract that keeps enough money in reserve to refund ticket holders. The React app lets buyers download their tickets as PDFs.
 
